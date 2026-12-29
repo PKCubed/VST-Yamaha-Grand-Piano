@@ -2,6 +2,8 @@
 
 My church's Yamaha Grand Piano. I recorded it with two Rode M5 microphones placed inside the piano above the strings with 3D-printed brackets. I recorded 3.5 hours of audio for this plugin to get as accurate of a representation as possible. This includes every other key press at multiple velocities, held out as well as short blips to obtain the damped decay of the strings. I also did my best to capture the acoustics of the piano itself, not just the strings. This includes impulse responses of the whole piano (wood, soundboard, etc.) as well as with the string dampers lifted to capture the sustained impulse response. Additionally, I recorded samples of the hammers sliding against each other, the pedal noises, and the tapping of the keys. This is about as close as it gets to playing the real thing. 
 
+<img width="2496" height="1504" alt="image" src="https://github.com/user-attachments/assets/73a9ef15-022f-4652-95b7-9f110f3bb6ae" />
+
 ## Controls
 
 - Key Taps - The level of the sound of the keys hitting the bottom when you play them. They get louder the harder you play.  
