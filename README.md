@@ -19,7 +19,7 @@ My church's Yamaha Grand Piano. I recorded it with two Rode M5 microphones place
 - Room - Introduces a room reverb to give the piano a space. This is separate from the resonance, which is just the piano.  
 - Volume - Adjusts the overall output volume of the plugin.  
 ---
-- Soft Pedal - Makes the notes a little quieter and mellower. I didn't record notes with this pedal down, so this one is simulated.  
+- Soft Pedal - Makes the notes a little quieter and mellower. I didn't record notes with this pedal down, this one is simulated.  
 - Sostenuto Pedal - Holds only the notes you already have down when you press it. Anything you play after that works like normal.  
 - Sustain Pedal - Holds the notes until you release the pedal, and lets the rest of the strings ring along. Half pedaling works if your pedal supports it. In your DAW, you may want to link your MIDI pedal to this control and disable "Foot pedal controls note off".  
 
