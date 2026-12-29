@@ -25,7 +25,7 @@ My church's Yamaha Grand Piano. I recorded it with two Rode M5 microphones place
 This plugin runs as a 64-bit VST3 on Windows, Linux, and Mac, and also as an Audio Unit on Mac (for Logic and GarageBand). It's been tested standalone and in FL Studio so far. The Mac version is new and hasn't been tried in a music program yet. I build it upon the DPF framework, which of course uses Pugl for windowing, and PlutoVG for graphics.
 
 ## Requirements
-Right now, this plugin requires about 
+Right now, this plugin requires about 300 MB of memory and 230 MB of disk space.
 
 ## Installation Instructions
 1. Download the zip for your system from the [Releases page](../../releases) and unzip it.
