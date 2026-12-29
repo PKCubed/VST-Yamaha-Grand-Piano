@@ -9,8 +9,8 @@
 #include <memory>
 #include <vector>
 class Resonator {
-    typedef std::complex<float> C; static constexpr int B = 512, N = 2 * B; int parts = 0, bins = 0, at = 0, now = 0; bool quiet = true; float gate = 1, free = 0, loud = 0, up = 1, fall = 1, was = -1, rate = 48000;
-    void clear() { std::fill(X.begin(), X.end(), C()); std::fill(in.begin(), in.end(), 0.f); std::fill(outL.begin(), outL.end(), 0.f); outR = outL; at = now = 0; gate = 1; free = loud = 0; quiet = true; }
+    typedef std::complex<float> C; static constexpr int B = 512, N = 2 * B; int parts = 0, bins = 0, at = 0, now = 0; bool quiet = true; float gate = 1, free = 0, near = 0, loud = 0, up = 1, off = 1, fall = 1, was = -1, rate = 48000;
+    void clear() { std::fill(X.begin(), X.end(), C()); std::fill(in.begin(), in.end(), 0.f); std::fill(outL.begin(), outL.end(), 0.f); outR = outL; at = now = 0; gate = 1; free = near = loud = 0; quiet = true; }
     std::vector<C> HL, HR, X, turn, w; std::vector<int> rev; std::vector<float> in, outL, outR;
     void fft(C* a, bool back) {
         for (int i = 0; i < N; ++i) if (i < rev[i]) std::swap(a[i], a[rev[i]]);
@@ -39,14 +39,17 @@ public:
             std::fill(w.begin(), w.end(), C()); for (int i = 0; i < B; ++i) { const double t = (p * (double)B + i + B) * step; const size_t k = (size_t)t; const float f = (float)(t - k); w[i] = g * (s[2 * k + c] * (1 - f) + s[2 * k + 2 + c] * f); }
             fft(w.data(), false); std::copy(w.begin(), w.begin() + bins, (c ? HR : HL).begin() + (size_t)p * bins);
         }
-        up = 1 - std::exp(-1.f / (.01f * (float)sr)); was = -1;
+        up = 1 - std::exp(-1.f / (kOff * (float)sr)); off = 1 - std::exp(-1.f / (.01f * (float)sr)); was = -1;
     }
 
+    // The felts do not leave the strings all at once, however quickly the pedal goes down: twice this long, in seconds. If they did, a chord that is already sounding
+    // would wake all the strings with a jolt, and one would hear the sound change a moment after the chord.
+    static constexpr float kOff = .06f;
     // One sample. lift: how far the dampers are up. While they are down they really stop the strings: all that is still to come from what was played so far is made smaller for good,
     // so pressing the pedal again brings nothing back.
     void run(float x, float lift, float& l, float& r) {
         l = r = 0; if (!parts) return; if (lift > 0) quiet = false; else if (quiet) return;
-        free += (lift - free) * up; if (lift != was) { was = lift; fall = lift >= 1 ? 1.f : std::exp(-1.f / (.05f * std::pow(80.f, lift) * rate)); }
+        if (lift < free) free = near = free + (lift - free) * off; else { near += (lift - near) * up; free += (near - free) * up; } if (lift != was) { was = lift; fall = lift >= 1 ? 1.f : std::exp(-1.f / (.05f * std::pow(80.f, lift) * rate)); }
         gate *= fall; l = outL[at] * gate; r = outR[at] * gate; in[B + at] = x * free * gate;
         if (++at < B) return; at = 0; loud *= gate; if (lift <= 0 && loud < 1e-4f) { clear(); return; }
         if (gate < 1) { for (auto& q : X) q *= gate; for (int i = 0; i < B; ++i) in[i] *= gate; gate = 1; } if (lift > 0) loud = 1; block();
