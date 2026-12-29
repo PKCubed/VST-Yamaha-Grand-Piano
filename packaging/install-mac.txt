@@ -1,0 +1,9 @@
+@NAME@ @VERSION@  by @BRAND@  (macOS 10.13 or newer, Intel and Apple chips, Audio Unit and VST3)
+
+INSTALL
+1. Close your music program.
+2. Double-click "Install @NAME@.pkg". macOS will say it cannot check who made it.
+   Click Done, open System Settings > Privacy & Security, scroll down and click "Open Anyway".
+3. Follow the installer. It installs the Audio Unit (Logic, GarageBand) and the VST3 (most others).
+4. Open your program. It should find "@NAME@" by itself, under @BRAND@.
+

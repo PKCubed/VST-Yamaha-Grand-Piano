@@ -1,0 +1,30 @@
+# Builds and checks the Mac version on one of GitHub's Macs. Start it from the Actions tab ("Run workflow"). The result is under Artifacts.
+name: Mac
+on:
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  mac:
+    runs-on: macos-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: . ./plugin.conf; for v in NAME FILE BRAND_ID UNIQUE_ID; do echo "$v=${!v}" >> "$GITHUB_ENV"; done
+      - run: python3 tools/config.py check
+      - run: python3 -m venv .venv && .venv/bin/pip install -q numpy scipy soundfile pedalboard mido
+      - run: scripts/make-bank.sh
+      - run: scripts/build-mac.sh
+      - run: scripts/package-mac.sh
+      - run: .venv/bin/python tests/engine_test.py
+      - run: .venv/bin/python tests/vst3_test.py
+      - name: Install it and let Apple's own checker try the Audio Unit
+        run: |
+          sudo installer -pkg "dist/mac/$NAME/Install $NAME.pkg" -target /
+          ls -d "/Library/Audio/Plug-Ins/VST3/$FILE.vst3" "/Library/Audio/Plug-Ins/Components/$FILE.component"
+          killall -9 AudioComponentRegistrar || true
+          auval -v aumu "$UNIQUE_ID" "$BRAND_ID"
+      - name: Picture of the window
+        run: .venv/bin/python tests/mac_window.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "${{ env.NAME }} for Mac", path: "dist/*.zip\ndist/*.png" }

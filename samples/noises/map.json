@@ -1,0 +1,1127 @@
+[
+ {
+  "kind": "ring",
+  "key": 21,
+  "cents": -47.7,
+  "out": "ring_021_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 21,
+  "cents": 0.0,
+  "out": "ring_021_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 22,
+  "cents": -40.96666666666667,
+  "out": "ring_022_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 22,
+  "cents": 0.0,
+  "out": "ring_022_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 23,
+  "cents": -34.233333333333334,
+  "out": "ring_023_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 23,
+  "cents": 0.0,
+  "out": "ring_023_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 24,
+  "cents": -27.5,
+  "out": "ring_024_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 24,
+  "cents": 0.0,
+  "out": "ring_024_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 25,
+  "cents": -31.1,
+  "out": "ring_025_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 25,
+  "cents": 0.0,
+  "out": "ring_025_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 26,
+  "cents": -34.7,
+  "out": "ring_026_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 26,
+  "cents": 0.0,
+  "out": "ring_026_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 27,
+  "cents": -31.85,
+  "out": "ring_027_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 27,
+  "cents": 0.0,
+  "out": "ring_027_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 28,
+  "cents": -29.0,
+  "out": "ring_028_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 28,
+  "cents": 0.0,
+  "out": "ring_028_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 29,
+  "cents": -25.65,
+  "out": "ring_029_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 29,
+  "cents": 0.0,
+  "out": "ring_029_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 30,
+  "cents": -22.3,
+  "out": "ring_030_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 30,
+  "cents": 0.0,
+  "out": "ring_030_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 31,
+  "cents": -21.15,
+  "out": "ring_031_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 31,
+  "cents": 0.0,
+  "out": "ring_031_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 32,
+  "cents": -20.0,
+  "out": "ring_032_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 32,
+  "cents": 0.0,
+  "out": "ring_032_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 33,
+  "cents": -16.9,
+  "out": "ring_033_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 33,
+  "cents": 0.0,
+  "out": "ring_033_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 34,
+  "cents": -13.8,
+  "out": "ring_034_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 34,
+  "cents": 0.0,
+  "out": "ring_034_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 35,
+  "cents": -16.15,
+  "out": "ring_035_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 35,
+  "cents": 0.0,
+  "out": "ring_035_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 36,
+  "cents": -18.5,
+  "out": "ring_036_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 36,
+  "cents": 0.0,
+  "out": "ring_036_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 37,
+  "cents": -18.45,
+  "out": "ring_037_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 37,
+  "cents": 0.0,
+  "out": "ring_037_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 38,
+  "cents": -18.4,
+  "out": "ring_038_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 38,
+  "cents": 0.0,
+  "out": "ring_038_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 39,
+  "cents": -16.65,
+  "out": "ring_039_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 39,
+  "cents": 0.0,
+  "out": "ring_039_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 40,
+  "cents": -14.9,
+  "out": "ring_040_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 40,
+  "cents": 0.0,
+  "out": "ring_040_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 41,
+  "cents": -14.100000000000001,
+  "out": "ring_041_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 41,
+  "cents": 0.0,
+  "out": "ring_041_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 42,
+  "cents": -13.3,
+  "out": "ring_042_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 42,
+  "cents": 0.0,
+  "out": "ring_042_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 43,
+  "cents": -12.350000000000001,
+  "out": "ring_043_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 43,
+  "cents": 0.0,
+  "out": "ring_043_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 44,
+  "cents": -11.4,
+  "out": "ring_044_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 44,
+  "cents": 0.0,
+  "out": "ring_044_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 45,
+  "cents": -10.9,
+  "out": "ring_045_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 45,
+  "cents": 0.0,
+  "out": "ring_045_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 46,
+  "cents": -10.4,
+  "out": "ring_046_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 46,
+  "cents": 0.0,
+  "out": "ring_046_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 47,
+  "cents": -12.0,
+  "out": "ring_047_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 47,
+  "cents": 0.0,
+  "out": "ring_047_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 48,
+  "cents": -13.6,
+  "out": "ring_048_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 48,
+  "cents": 0.0,
+  "out": "ring_048_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 49,
+  "cents": -12.6,
+  "out": "ring_049_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 49,
+  "cents": 0.0,
+  "out": "ring_049_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 50,
+  "cents": -11.6,
+  "out": "ring_050_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 50,
+  "cents": 0.0,
+  "out": "ring_050_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 51,
+  "cents": -11.2,
+  "out": "ring_051_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 51,
+  "cents": 0.0,
+  "out": "ring_051_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 52,
+  "cents": -10.8,
+  "out": "ring_052_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 52,
+  "cents": 0.0,
+  "out": "ring_052_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 53,
+  "cents": -10.4,
+  "out": "ring_053_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 53,
+  "cents": 0.0,
+  "out": "ring_053_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 54,
+  "cents": -10.0,
+  "out": "ring_054_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 54,
+  "cents": 0.0,
+  "out": "ring_054_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 55,
+  "cents": -7.9,
+  "out": "ring_055_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 55,
+  "cents": 0.0,
+  "out": "ring_055_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 56,
+  "cents": -5.8,
+  "out": "ring_056_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 56,
+  "cents": 0.0,
+  "out": "ring_056_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 57,
+  "cents": -6.5,
+  "out": "ring_057_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 57,
+  "cents": 0.0,
+  "out": "ring_057_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 58,
+  "cents": -7.2,
+  "out": "ring_058_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 58,
+  "cents": 0.0,
+  "out": "ring_058_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 59,
+  "cents": -8.7,
+  "out": "ring_059_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 59,
+  "cents": 0.0,
+  "out": "ring_059_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 60,
+  "cents": -10.2,
+  "out": "ring_060_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 60,
+  "cents": 0.0,
+  "out": "ring_060_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 61,
+  "cents": -8.45,
+  "out": "ring_061_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 61,
+  "cents": 0.0,
+  "out": "ring_061_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 62,
+  "cents": -6.7,
+  "out": "ring_062_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 62,
+  "cents": 0.0,
+  "out": "ring_062_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 63,
+  "cents": -7.300000000000001,
+  "out": "ring_063_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 63,
+  "cents": 0.0,
+  "out": "ring_063_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 64,
+  "cents": -7.9,
+  "out": "ring_064_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 64,
+  "cents": 0.0,
+  "out": "ring_064_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 65,
+  "cents": -6.7,
+  "out": "ring_065_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 65,
+  "cents": 0.0,
+  "out": "ring_065_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 66,
+  "cents": -5.5,
+  "out": "ring_066_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 66,
+  "cents": 0.0,
+  "out": "ring_066_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 67,
+  "cents": -6.5,
+  "out": "ring_067_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 67,
+  "cents": 0.0,
+  "out": "ring_067_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 68,
+  "cents": -7.5,
+  "out": "ring_068_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 68,
+  "cents": 0.0,
+  "out": "ring_068_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 69,
+  "cents": -6.4,
+  "out": "ring_069_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 69,
+  "cents": 0.0,
+  "out": "ring_069_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 70,
+  "cents": -5.3,
+  "out": "ring_070_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 70,
+  "cents": 0.0,
+  "out": "ring_070_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 71,
+  "cents": -6.6,
+  "out": "ring_071_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 71,
+  "cents": 0.0,
+  "out": "ring_071_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 72,
+  "cents": -7.9,
+  "out": "ring_072_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 72,
+  "cents": 0.0,
+  "out": "ring_072_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 73,
+  "cents": -6.1,
+  "out": "ring_073_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 73,
+  "cents": 0.0,
+  "out": "ring_073_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 74,
+  "cents": -4.3,
+  "out": "ring_074_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 74,
+  "cents": 0.0,
+  "out": "ring_074_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 75,
+  "cents": -4.9,
+  "out": "ring_075_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 75,
+  "cents": 0.0,
+  "out": "ring_075_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 76,
+  "cents": -5.5,
+  "out": "ring_076_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 76,
+  "cents": 0.0,
+  "out": "ring_076_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 77,
+  "cents": -4.15,
+  "out": "ring_077_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 77,
+  "cents": 0.0,
+  "out": "ring_077_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 78,
+  "cents": -2.8,
+  "out": "ring_078_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 78,
+  "cents": 0.0,
+  "out": "ring_078_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 79,
+  "cents": -2.55,
+  "out": "ring_079_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 79,
+  "cents": 0.0,
+  "out": "ring_079_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 80,
+  "cents": -2.3,
+  "out": "ring_080_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 80,
+  "cents": 0.0,
+  "out": "ring_080_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 81,
+  "cents": -1.5,
+  "out": "ring_081_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 81,
+  "cents": 0.0,
+  "out": "ring_081_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 82,
+  "cents": -0.7,
+  "out": "ring_082_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 82,
+  "cents": 0.0,
+  "out": "ring_082_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 83,
+  "cents": -0.95,
+  "out": "ring_083_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 83,
+  "cents": 0.0,
+  "out": "ring_083_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 84,
+  "cents": -1.2,
+  "out": "ring_084_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 84,
+  "cents": 0.0,
+  "out": "ring_084_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 85,
+  "cents": -0.44999999999999996,
+  "out": "ring_085_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 85,
+  "cents": 0.0,
+  "out": "ring_085_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 86,
+  "cents": 0.3,
+  "out": "ring_086_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 86,
+  "cents": 0.0,
+  "out": "ring_086_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 87,
+  "cents": 1.6,
+  "out": "ring_087_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 87,
+  "cents": 0.0,
+  "out": "ring_087_body.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 88,
+  "cents": 2.9,
+  "out": "ring_088_own.flac"
+ },
+ {
+  "kind": "ring",
+  "key": 88,
+  "cents": 0.0,
+  "out": "ring_088_body.flac"
+ },
+ {
+  "kind": "release",
+  "file": "Mechanics - Hammer Returns.flac",
+  "at": 2.98,
+  "out": "release_01.flac"
+ },
+ {
+  "kind": "release",
+  "file": "Mechanics - Hammer Returns.flac",
+  "at": 9.01,
+  "out": "release_02.flac"
+ },
+ {
+  "kind": "release",
+  "file": "Mechanics - Hammer Returns.flac",
+  "at": 13.72,
+  "out": "release_03.flac"
+ },
+ {
+  "kind": "release",
+  "file": "Mechanics - Hammer Returns.flac",
+  "at": 17.13,
+  "out": "release_04.flac"
+ },
+ {
+  "kind": "release",
+  "file": "Mechanics - Hammer Returns.flac",
+  "at": 26.24,
+  "out": "release_05.flac"
+ },
+ {
+  "kind": "release",
+  "file": "Mechanics - Hammer Returns.flac",
+  "at": 29.97,
+  "out": "release_06.flac"
+ },
+ {
+  "kind": "release",
+  "file": "Mechanics - Hammer Returns.flac",
+  "at": 36.63,
+  "out": "release_07.flac"
+ },
+ {
+  "kind": "release",
+  "file": "Mechanics - Hammer Returns.flac",
+  "at": 91.5,
+  "out": "release_08.flac"
+ },
+ {
+  "kind": "release",
+  "file": "Mechanics - Hammer Returns.flac",
+  "at": 93.43,
+  "out": "release_09.flac"
+ },
+ {
+  "kind": "release",
+  "file": "Mechanics - Hammer Returns.flac",
+  "at": 95.84,
+  "out": "release_10.flac"
+ },
+ {
+  "kind": "release",
+  "file": "Mechanics - Hammer Returns.flac",
+  "at": 102.0,
+  "out": "release_11.flac"
+ },
+ {
+  "kind": "release",
+  "file": "Mechanics - Hammer Returns.flac",
+  "at": 105.27,
+  "out": "release_12.flac"
+ },
+ {
+  "kind": "release",
+  "file": "Mechanics - Hammer Returns.flac",
+  "at": 108.96,
+  "out": "release_13.flac"
+ },
+ {
+  "kind": "release",
+  "file": "Mechanics - Hammer Returns.flac",
+  "at": 112.68,
+  "out": "release_14.flac"
+ },
+ {
+  "kind": "release",
+  "file": "Mechanics - Hammer Returns.flac",
+  "at": 133.84,
+  "out": "release_15.flac"
+ },
+ {
+  "kind": "tap",
+  "file": "Mechanics - Key Taps.flac",
+  "at": 3.75,
+  "key": 28,
+  "out": "tap_01_028.flac"
+ },
+ {
+  "kind": "tap",
+  "file": "Mechanics - Key Taps.flac",
+  "at": 5.54,
+  "key": 33,
+  "out": "tap_02_033.flac"
+ },
+ {
+  "kind": "tap",
+  "file": "Mechanics - Key Taps.flac",
+  "at": 7.35,
+  "key": 38,
+  "out": "tap_03_038.flac"
+ },
+ {
+  "kind": "tap",
+  "file": "Mechanics - Key Taps.flac",
+  "at": 9.19,
+  "key": 42,
+  "out": "tap_04_042.flac"
+ },
+ {
+  "kind": "tap",
+  "file": "Mechanics - Key Taps.flac",
+  "at": 10.86,
+  "key": 46,
+  "out": "tap_05_046.flac"
+ },
+ {
+  "kind": "tap",
+  "file": "Mechanics - Key Taps.flac",
+  "at": 16.54,
+  "key": 50,
+  "out": "tap_06_050.flac"
+ },
+ {
+  "kind": "tap",
+  "file": "Mechanics - Key Taps.flac",
+  "at": 18.35,
+  "key": 54,
+  "out": "tap_07_054.flac"
+ },
+ {
+  "kind": "tap",
+  "file": "Mechanics - Key Taps.flac",
+  "at": 20.59,
+  "key": 60,
+  "out": "tap_08_060.flac"
+ },
+ {
+  "kind": "tap",
+  "file": "Mechanics - Key Taps.flac",
+  "at": 22.7,
+  "key": 70,
+  "out": "tap_09_070.flac"
+ },
+ {
+  "kind": "tap",
+  "file": "Mechanics - Key Taps.flac",
+  "at": 24.78,
+  "key": 78,
+  "out": "tap_10_078.flac"
+ },
+ {
+  "kind": "tap",
+  "file": "Mechanics - Key Taps.flac",
+  "at": 27.04,
+  "key": 86,
+  "out": "tap_11_086.flac"
+ },
+ {
+  "kind": "tap",
+  "file": "Mechanics - Key Taps.flac",
+  "at": 31.66,
+  "key": 92,
+  "out": "tap_12_092.flac"
+ },
+ {
+  "kind": "tap",
+  "file": "Mechanics - Key Taps.flac",
+  "at": 33.53,
+  "key": 98,
+  "out": "tap_13_098.flac"
+ },
+ {
+  "kind": "tap",
+  "file": "Mechanics - Key Taps.flac",
+  "at": 42.62,
+  "key": 28,
+  "out": "tap_14_028.flac"
+ },
+ {
+  "kind": "tap",
+  "file": "Mechanics - Key Taps.flac",
+  "at": 60.55,
+  "key": 28,
+  "out": "tap_15_028.flac"
+ },
+ {
+  "kind": "tap",
+  "file": "Mechanics - Key Taps.flac",
+  "at": 62.64,
+  "key": 46,
+  "out": "tap_16_046.flac"
+ },
+ {
+  "kind": "tap",
+  "file": "Mechanics - Key Taps.flac",
+  "at": 64.68,
+  "key": 46,
+  "out": "tap_17_046.flac"
+ },
+ {
+  "kind": "down",
+  "file": "Mechanics - Right Pedal.flac",
+  "at": 5.62,
+  "out": "down_01.flac"
+ },
+ {
+  "kind": "down",
+  "file": "Mechanics - Right Pedal.flac",
+  "at": 13.22,
+  "out": "down_02.flac"
+ },
+ {
+  "kind": "down",
+  "file": "Mechanics - Right Pedal.flac",
+  "at": 16.6,
+  "out": "down_03.flac"
+ },
+ {
+  "kind": "up",
+  "file": "Mechanics - Right Pedal.flac",
+  "at": 3.7,
+  "out": "up_01.flac"
+ },
+ {
+  "kind": "up",
+  "file": "Mechanics - Right Pedal.flac",
+  "at": 11.2,
+  "out": "up_02.flac"
+ },
+ {
+  "kind": "up",
+  "file": "Mechanics - Right Pedal.flac",
+  "at": 22.12,
+  "out": "up_03.flac"
+ },
+ {
+  "kind": "leftdown",
+  "file": "Mechanics - Left Pedal.flac",
+  "at": 8.18,
+  "out": "leftdown_01.flac"
+ },
+ {
+  "kind": "leftdown",
+  "file": "Mechanics - Left Pedal.flac",
+  "at": 12.84,
+  "out": "leftdown_02.flac"
+ },
+ {
+  "kind": "leftdown",
+  "file": "Mechanics - Left Pedal.flac",
+  "at": 22.06,
+  "out": "leftdown_03.flac"
+ },
+ {
+  "kind": "leftdown",
+  "file": "Mechanics - Left Pedal.flac",
+  "at": 26.2,
+  "out": "leftdown_04.flac"
+ },
+ {
+  "kind": "leftdown",
+  "file": "Mechanics - Left Pedal.flac",
+  "at": 30.3,
+  "out": "leftdown_05.flac"
+ },
+ {
+  "kind": "leftup",
+  "file": "Mechanics - Left Pedal.flac",
+  "at": 15.55,
+  "out": "leftup_01.flac"
+ },
+ {
+  "kind": "leftup",
+  "file": "Mechanics - Left Pedal.flac",
+  "at": 10.72,
+  "out": "leftup_02.flac"
+ },
+ {
+  "kind": "leftup",
+  "file": "Mechanics - Left Pedal.flac",
+  "at": 24.18,
+  "out": "leftup_03.flac"
+ },
+ {
+  "kind": "open",
+  "file": "Cover Closed - Short Notes and Knocks.flac",
+  "at": 501.03,
+  "fit": [
+   -9,
+   11,
+   7,
+   5,
+   1,
+   5,
+   11
+  ],
+  "gain": 0.005401867164280663,
+  "out": "open_01.flac"
+ }
+]

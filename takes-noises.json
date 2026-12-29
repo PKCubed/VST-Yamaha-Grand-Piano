@@ -1,0 +1,467 @@
+[
+ {
+  "kind": "release",
+  "file": "Mechanics - Hammer Returns.flac",
+  "at": 2.98
+ },
+ {
+  "kind": "release",
+  "file": "Mechanics - Hammer Returns.flac",
+  "at": 9.01
+ },
+ {
+  "kind": "release",
+  "file": "Mechanics - Hammer Returns.flac",
+  "at": 13.72
+ },
+ {
+  "kind": "release",
+  "file": "Mechanics - Hammer Returns.flac",
+  "at": 17.13
+ },
+ {
+  "kind": "release",
+  "file": "Mechanics - Hammer Returns.flac",
+  "at": 26.24
+ },
+ {
+  "kind": "release",
+  "file": "Mechanics - Hammer Returns.flac",
+  "at": 29.97
+ },
+ {
+  "kind": "release",
+  "file": "Mechanics - Hammer Returns.flac",
+  "at": 36.63
+ },
+ {
+  "kind": "release",
+  "file": "Mechanics - Hammer Returns.flac",
+  "at": 91.5
+ },
+ {
+  "kind": "release",
+  "file": "Mechanics - Hammer Returns.flac",
+  "at": 93.43
+ },
+ {
+  "kind": "release",
+  "file": "Mechanics - Hammer Returns.flac",
+  "at": 95.84
+ },
+ {
+  "kind": "release",
+  "file": "Mechanics - Hammer Returns.flac",
+  "at": 102.0
+ },
+ {
+  "kind": "release",
+  "file": "Mechanics - Hammer Returns.flac",
+  "at": 105.27
+ },
+ {
+  "kind": "release",
+  "file": "Mechanics - Hammer Returns.flac",
+  "at": 108.96
+ },
+ {
+  "kind": "release",
+  "file": "Mechanics - Hammer Returns.flac",
+  "at": 112.68
+ },
+ {
+  "kind": "release",
+  "file": "Mechanics - Hammer Returns.flac",
+  "at": 133.84
+ },
+ {
+  "kind": "tap",
+  "file": "Mechanics - Key Taps.flac",
+  "at": 3.75,
+  "key": 28
+ },
+ {
+  "kind": "tap",
+  "file": "Mechanics - Key Taps.flac",
+  "at": 5.54,
+  "key": 33
+ },
+ {
+  "kind": "tap",
+  "file": "Mechanics - Key Taps.flac",
+  "at": 7.35,
+  "key": 38
+ },
+ {
+  "kind": "tap",
+  "file": "Mechanics - Key Taps.flac",
+  "at": 9.19,
+  "key": 42
+ },
+ {
+  "kind": "tap",
+  "file": "Mechanics - Key Taps.flac",
+  "at": 10.86,
+  "key": 46
+ },
+ {
+  "kind": "tap",
+  "file": "Mechanics - Key Taps.flac",
+  "at": 16.54,
+  "key": 50
+ },
+ {
+  "kind": "tap",
+  "file": "Mechanics - Key Taps.flac",
+  "at": 18.35,
+  "key": 54
+ },
+ {
+  "kind": "tap",
+  "file": "Mechanics - Key Taps.flac",
+  "at": 20.59,
+  "key": 60
+ },
+ {
+  "kind": "tap",
+  "file": "Mechanics - Key Taps.flac",
+  "at": 22.7,
+  "key": 70
+ },
+ {
+  "kind": "tap",
+  "file": "Mechanics - Key Taps.flac",
+  "at": 24.78,
+  "key": 78
+ },
+ {
+  "kind": "tap",
+  "file": "Mechanics - Key Taps.flac",
+  "at": 27.04,
+  "key": 86
+ },
+ {
+  "kind": "tap",
+  "file": "Mechanics - Key Taps.flac",
+  "at": 31.66,
+  "key": 92
+ },
+ {
+  "kind": "tap",
+  "file": "Mechanics - Key Taps.flac",
+  "at": 33.53,
+  "key": 98
+ },
+ {
+  "kind": "tap",
+  "file": "Mechanics - Key Taps.flac",
+  "at": 42.62,
+  "key": 28
+ },
+ {
+  "kind": "tap",
+  "file": "Mechanics - Key Taps.flac",
+  "at": 60.55,
+  "key": 28
+ },
+ {
+  "kind": "tap",
+  "file": "Mechanics - Key Taps.flac",
+  "at": 62.64,
+  "key": 46
+ },
+ {
+  "kind": "tap",
+  "file": "Mechanics - Key Taps.flac",
+  "at": 64.68,
+  "key": 46
+ },
+ {
+  "kind": "down",
+  "file": "Mechanics - Right Pedal.flac",
+  "at": 5.62
+ },
+ {
+  "kind": "down",
+  "file": "Mechanics - Right Pedal.flac",
+  "at": 13.22
+ },
+ {
+  "kind": "down",
+  "file": "Mechanics - Right Pedal.flac",
+  "at": 16.6
+ },
+ {
+  "kind": "up",
+  "file": "Mechanics - Right Pedal.flac",
+  "at": 3.7
+ },
+ {
+  "kind": "up",
+  "file": "Mechanics - Right Pedal.flac",
+  "at": 11.2
+ },
+ {
+  "kind": "up",
+  "file": "Mechanics - Right Pedal.flac",
+  "at": 22.12
+ },
+ {
+  "kind": "leftdown",
+  "file": "Mechanics - Left Pedal.flac",
+  "at": 8.18
+ },
+ {
+  "kind": "leftdown",
+  "file": "Mechanics - Left Pedal.flac",
+  "at": 12.84
+ },
+ {
+  "kind": "leftdown",
+  "file": "Mechanics - Left Pedal.flac",
+  "at": 22.06
+ },
+ {
+  "kind": "leftdown",
+  "file": "Mechanics - Left Pedal.flac",
+  "at": 26.2
+ },
+ {
+  "kind": "leftdown",
+  "file": "Mechanics - Left Pedal.flac",
+  "at": 30.3
+ },
+ {
+  "kind": "leftup",
+  "file": "Mechanics - Left Pedal.flac",
+  "at": 15.55
+ },
+ {
+  "kind": "leftup",
+  "file": "Mechanics - Left Pedal.flac",
+  "at": 10.72
+ },
+ {
+  "kind": "leftup",
+  "file": "Mechanics - Left Pedal.flac",
+  "at": 24.18
+ },
+ {
+  "kind": "ring",
+  "file": "Cover Closed - Short Hits.flac",
+  "at": 173.81,
+  "key": 21
+ },
+ {
+  "kind": "ring",
+  "file": "Cover Closed - Short Hits.flac",
+  "at": 184.47,
+  "key": 24
+ },
+ {
+  "kind": "ring",
+  "file": "Cover Closed - Short Hits 2.flac",
+  "at": 10.1,
+  "key": 26
+ },
+ {
+  "kind": "ring",
+  "file": "Cover Closed - Short Hits.flac",
+  "at": 193.59,
+  "key": 28
+ },
+ {
+  "kind": "ring",
+  "file": "Cover Closed - Short Hits 2.flac",
+  "at": 26.9,
+  "key": 30
+ },
+ {
+  "kind": "ring",
+  "file": "Cover Closed - Short Hits.flac",
+  "at": 201.24,
+  "key": 32
+ },
+ {
+  "kind": "ring",
+  "file": "Cover Closed - Short Hits 2.flac",
+  "at": 72.2,
+  "key": 34
+ },
+ {
+  "kind": "ring",
+  "file": "Cover Closed - Short Hits.flac",
+  "at": 210.33,
+  "key": 36
+ },
+ {
+  "kind": "ring",
+  "file": "Cover Closed - Short Hits 2.flac",
+  "at": 114.0,
+  "key": 38
+ },
+ {
+  "kind": "ring",
+  "file": "Cover Closed - Short Hits.flac",
+  "at": 218.2,
+  "key": 40
+ },
+ {
+  "kind": "ring",
+  "file": "Cover Closed - Short Hits 2.flac",
+  "at": 167.4,
+  "key": 42
+ },
+ {
+  "kind": "ring",
+  "file": "Cover Closed - Short Hits.flac",
+  "at": 225.4,
+  "key": 44
+ },
+ {
+  "kind": "ring",
+  "file": "Cover Closed - Short Hits 2.flac",
+  "at": 191.2,
+  "key": 46
+ },
+ {
+  "kind": "ring",
+  "file": "Cover Closed - Short Hits.flac",
+  "at": 233.61,
+  "key": 48
+ },
+ {
+  "kind": "ring",
+  "file": "Cover Closed - Short Hits 2.flac",
+  "at": 222.9,
+  "key": 50
+ },
+ {
+  "kind": "ring",
+  "file": "Cover Closed - Short Hits.flac",
+  "at": 240.66,
+  "key": 52
+ },
+ {
+  "kind": "ring",
+  "file": "Cover Closed - Short Hits 2.flac",
+  "at": 257.1,
+  "key": 54
+ },
+ {
+  "kind": "ring",
+  "file": "Cover Closed - Short Hits.flac",
+  "at": 246.66,
+  "key": 56
+ },
+ {
+  "kind": "ring",
+  "file": "Cover Closed - Short Hits 2.flac",
+  "at": 287.1,
+  "key": 58
+ },
+ {
+  "kind": "ring",
+  "file": "Cover Closed - Short Hits.flac",
+  "at": 252.84,
+  "key": 60
+ },
+ {
+  "kind": "ring",
+  "file": "Cover Closed - Short Hits 2.flac",
+  "at": 292.9,
+  "key": 62
+ },
+ {
+  "kind": "ring",
+  "file": "Cover Closed - Short Hits.flac",
+  "at": 260.26,
+  "key": 64
+ },
+ {
+  "kind": "ring",
+  "file": "Cover Closed - Short Hits 2.flac",
+  "at": 326.0,
+  "key": 66
+ },
+ {
+  "kind": "ring",
+  "file": "Cover Closed - Short Hits.flac",
+  "at": 266.5,
+  "key": 68
+ },
+ {
+  "kind": "ring",
+  "file": "Cover Closed - Short Hits 2.flac",
+  "at": 378.2,
+  "key": 70
+ },
+ {
+  "kind": "ring",
+  "file": "Cover Closed - Short Hits.flac",
+  "at": 272.42,
+  "key": 72
+ },
+ {
+  "kind": "ring",
+  "file": "Cover Closed - Short Hits 2.flac",
+  "at": 407.3,
+  "key": 74
+ },
+ {
+  "kind": "ring",
+  "file": "Cover Closed - Short Hits.flac",
+  "at": 279.62,
+  "key": 76
+ },
+ {
+  "kind": "ring",
+  "file": "Cover Closed - Short Hits 2.flac",
+  "at": 431.4,
+  "key": 78
+ },
+ {
+  "kind": "ring",
+  "file": "Cover Closed - Short Hits.flac",
+  "at": 292.6,
+  "key": 80
+ },
+ {
+  "kind": "ring",
+  "file": "Cover Closed - Short Hits 2.flac",
+  "at": 467.1,
+  "key": 82
+ },
+ {
+  "kind": "ring",
+  "file": "Cover Closed - Short Hits.flac",
+  "at": 315.4,
+  "key": 84
+ },
+ {
+  "kind": "ring",
+  "file": "Cover Closed - Short Hits 2.flac",
+  "at": 491.9,
+  "key": 86
+ },
+ {
+  "kind": "ring",
+  "file": "Cover Closed - Short Hits.flac",
+  "at": 331.9,
+  "key": 88
+ },
+ {
+  "kind": "open",
+  "file": "Cover Closed - Short Notes and Knocks.flac",
+  "at": 501.03,
+  "fit": [
+   -9,
+   11,
+   7,
+   5,
+   1,
+   5,
+   11
+  ]
+ }
+]

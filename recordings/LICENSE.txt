@@ -1,0 +1,5 @@
+The recordings and samples of this piano, in the folders "recordings" and "samples" and inside the finished plugin, are
+Copyright (c) 2026 PKCubed, licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+You may use, change and share them, also commercially, as long as you credit PKCubed, link to the license and say if you changed them.
+Music you make with this plugin is yours. No credit needed.
+Full text: LICENSE-CC-BY-4.0 in the main folder, or https://creativecommons.org/licenses/by/4.0/

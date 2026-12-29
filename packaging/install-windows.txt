@@ -1,0 +1,10 @@
+@NAME@ @VERSION@  by @BRAND@  (Windows 64-bit, VST3)
+
+INSTALL
+1. Close your music program.
+2. Copy the whole "@FILE@.vst3" folder into C:\Program Files\Common Files\VST3, replacing the older one.
+   (Windows will ask for permission. That is normal for this folder.)
+3. Open your program and let it look for new plugins.
+   In FL Studio: Options > Manage plugins > Find installed plugins. It appears under Generators.
+   Works in programs that load 64-bit VST3 instruments.
+

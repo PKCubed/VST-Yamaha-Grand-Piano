@@ -1,0 +1,55 @@
+SOUND
+Recorded with two microphones inside the piano, with its cover closed,
+at soft, medium and hard strengths. Every recorded press has the velocity it was
+really played at, and each key you play uses the closest one. Repeats alternate between
+similar presses. With the sustain pedal down, hitting a key again adds to what is already ringing.
+
+PEDALS  (the three switches, in the order of the real pedals. A real pedal lights them up too)
+Soft pedal       the next notes are a little softer and mellower. This one is imitated, not recorded
+Sostenuto pedal  keeps only the notes that sound at the moment it goes down
+Sustain pedal    keeps every note ringing. A pedal that can tell how far down it is also works
+                 halfway: the higher you let it come up, the faster the notes die away
+MIDI controllers: 67 soft, 66 sostenuto, 64 sustain.
+
+Real pedals work by themselves in most programs. FL Studio keeps the sustain pedal to itself,
+so there you link it to the switch:
+ 1. Options > MIDI settings: untick "Foot pedal controls note off".
+ 2. Click the "Sustain pedal" switch once, then choose Tools > Last tweaked > Link to controller.
+ 3. Press your pedal, and click Accept if the window is still open.
+FL Studio saves this link with the project. Save a project as a template to have it in new songs.
+
+Click the name or the PK logo to visit pkcubed.net.
+
+KNOBS  (drag up/down, Shift = fine, double-click = reset, mouse wheel works too)
+It opens in tune, with a little room around it and the piano's own noises on, quietly.
+For the bare recording: Tuning 100, Room 0, and the Mechanics knobs at 0.
+
+Knock    wood and hammer sound under each note, taken from the piano's highest keys
+@IF NOISES@
+The four small knobs under Mechanics are the piano's own noises. 0 = off, 100 = about as loud
+as on the real piano. They are quiet by nature.
+Key taps  keys landing at the bottom, louder the harder you play
+Hammers   hammers and dampers falling back when you let go of a key
+Pedals    the sustain and the soft pedal going down and coming up
+@END@
+Tone     darker / brighter (the picture's light follows it)
+Soften   fades each note in
+Release  how fast the dampers stop a note after you let go. Short notes stop faster than long ones,
+         and the top keys ring on, as on the real piano: they have no dampers
+Resonance  what rings on in the strings and the wood after a note has ended, and all the other
+         strings ringing along while the sustain pedal is down. 50 = as recorded
+Drift    slow tape-like pitch wobble
+Tuning   0 = in tune with other instruments, 100 = the piano as recorded
+Room     extra reverb
+Volume
+
+IF THE WINDOW MISBEHAVES
+Look for @FILE@.log in the temporary folder (%TEMP% on Windows, /tmp on Linux, "open $TMPDIR" in Terminal on a Mac).
+It only lists window sizes and stays on your computer.
+
+LICENSE AND CREDITS (the full licenses are in LICENSES.txt)
+Copyright (c) @YEAR@ @BRAND@. Free and open source: the code under MIT, @CREDIT@ under CC BY 4.0.
+Music you make with this plugin is yours. No credit needed.
+Built with DPF, (C) Filipe Coelho and contributors, and Pugl, (C) David Robillard. PlutoVG by Samuel Ugochukwu.
+Portions of this software are copyright (C) The FreeType Project (www.freetype.org). All rights reserved.
+dr_flac by David Reid. stb_truetype and stb_image by Sean Barrett. Fonts: Cardo by David J. Perry, Fira Sans by Mozilla and Telefonica.

@@ -1,0 +1,9 @@
+@NAME@ @VERSION@  by @BRAND@  (Linux 64-bit Intel/AMD, VST3)
+
+INSTALL
+1. Close your music program.
+2. Copy the whole "@FILE@.vst3" folder into the hidden folder .vst3 in your home folder
+   (make it if it is not there), replacing the older one.
+3. Open your program and let it look for new plugins.
+   Works in programs that load VST3 instruments. Needs a system from 2022 or newer (Ubuntu 22.04, Debian 12) with X11 or XWayland.
+
