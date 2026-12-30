@@ -77,9 +77,12 @@ const Bank& sharedBank()
         // From velocity 60 to 85 that turns around: a firm press sounds firm even when turned down, so it only comes in above the middle.
         // The medium-hard ones (95 and up) come in at most 10 early, so a key without a medium press does not turn bright halfway up.
         // The really hard presses wait until kHardFrom. Where a key has nothing in between (from 50 up), the gentlest of its hard presses fills in.
+        // Skip three softer-felt root recordings (E2=40, A#2=46, G#3=56) that sit 3.5-5.3 dB darker above 1.8 kHz
+        // than their neighbours so their keys borrow bright takes 1-2 semitones away.
+        auto isDullRoot = [](int root) { return root == 40 || root == 46 || root == 56; };
         bool middle[128] = {}; int fill[128]; std::fill_n(fill, 128, 999); for (auto& r : b.notes) { if (r.hard) fill[r.root] = std::min(fill[r.root], r.vel); else if (r.vel >= 50) middle[r.root] = true; }
         for (int set = 0; set < kSets; ++set) for (int key = 0; key < 128; ++key) for (int vel = 0; vel < 128; ++vel) {
-            float best = 1e9f; for (auto& r : b.notes) if (r.set == set && (vel >= kHardFrom || (!r.hard && (r.vel < 95 || vel >= r.vel - 10)) || (!middle[r.root] && r.vel == fill[r.root]))) { const float d = (float)(vel - r.vel), firm = std::min(1.f, std::max(0.f, (vel - 60) / 25.f)), far = std::max(0.f, -d - 25);
+            float best = 1e9f; for (auto& r : b.notes) if (!isDullRoot(r.root) && r.set == set && (vel >= kHardFrom || (!r.hard && (r.vel < 95 || vel >= r.vel - 10)) || (!middle[r.root] && r.vel == fill[r.root]))) { const float d = (float)(vel - r.vel), firm = std::min(1.f, std::max(0.f, (vel - 60) / 25.f)), far = std::max(0.f, -d - 25);
                 const float c = 6.f * std::abs(key - r.root) + (r.root < key ? 4.f : 0.f) + (d > 0 ? (.25f - .12f * firm) * d : -(.09f + .08f * firm) * d + .008f * far * far); if (c < best) { best = c; b.pick[set][key][vel] = (uint16_t)r.group; } }
         }
         return b;
