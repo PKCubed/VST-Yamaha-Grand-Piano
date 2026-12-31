@@ -138,6 +138,30 @@ class Engine {
         if (n >= kSounding && best) fadeOut(*best, .06f);
         return free ? *free : *any;
     }
+    // Per-key voicing trims (dB), measured across all 88 keys at vel 60/85/105 against a smooth acoustic contour
+    // (evens out the -12 dB D#6/E6 dip, B2-E3 seesaw, and C6-D6 hot spot while preserving the natural slope).
+    static float keyVoicing(int key) {
+        static constexpr float kKeyGainDb[128] = {
+            +0.00f, +0.00f, +0.00f, +0.00f, +0.00f, +0.00f, +0.00f, +0.00f,
+            +0.00f, +0.00f, +0.00f, +0.00f, +0.00f, +0.00f, +0.00f, +0.00f,
+            +0.00f, +0.00f, +0.00f, +0.00f, +0.00f, -0.09f, -0.08f, +0.23f,
+            +0.20f, -0.23f, -0.20f, -0.51f, -0.48f, +0.52f, +0.53f, -0.94f,
+            -0.91f, +0.34f, +0.33f, +0.44f, +0.43f, -1.14f, -1.20f, -1.27f,
+            +0.14f, +0.02f, -0.09f, -0.51f, -0.64f, -0.74f, +2.40f, +2.43f,
+            +2.50f, -1.56f, -1.43f, +2.58f, +2.74f, -0.43f, -0.21f, +0.03f,
+            -0.88f, -0.62f, -0.37f, -0.42f, -0.14f, -0.81f, -0.54f, +0.92f,
+            +1.14f, -0.44f, -0.13f, +0.69f, +1.07f, +0.92f, +1.29f, -1.47f,
+            -1.07f, +1.06f, +1.41f, -0.80f, -0.47f, -1.71f, -1.43f, -1.60f,
+            -1.48f, -1.67f, -1.83f, -3.05f, -3.47f, -2.48f, -3.09f, +7.80f,
+            +7.40f, +0.00f, +0.00f, +0.41f, +0.10f, -0.52f, -0.71f, -0.81f,
+            -0.90f, -1.56f, -1.63f, +2.78f, +2.75f, +1.95f, +1.97f, -0.75f,
+            -0.66f, -0.12f, +0.02f, +1.19f, +1.36f, +0.00f, +0.00f, +0.00f,
+            +0.00f, +0.00f, +0.00f, +0.00f, +0.00f, +0.00f, +0.00f, +0.00f,
+            +0.00f, +0.00f, +0.00f, +0.00f, +0.00f, +0.00f, +0.00f, +0.00f,
+        };
+        const float db = (key >= 0 && key < 128) ? kKeyGainDb[key] : 0.f;
+        return db != 0.f ? std::pow(10.f, db / 20.f) : 1.f;
+    }
     void knock(int key, float amount) {
         if (amount < .0001f || bank.knocks.empty()) return;
         Voice& x = alloc(); x = Voice(); x.r = &bank.knocks[rr++ % bank.knocks.size()]; stream(x).start(x.r); x.key = key; x.age = clock;
@@ -172,7 +196,7 @@ public:
         }
         Voice& x = alloc(); x = Voice(); x.r = r; stream(x).start(r); x.key = key; x.note = x.held = x.open = true; x.age = clock;
         const float cents = (key - r->root) * 100.f - r->cents * (1 - p[kTuning] / 100) + rnd() * 14.f * p[kDrift] / 100;
-        x.inc = (float)(r->rate / sr * std::pow(2., cents / 1200.)); x.gain = strength(vel) * std::pow(10.f, -.125f * una);      // the left pedal: a gentler recording, 2.5 dB down, a little duller
+        x.inc = (float)(r->rate / sr * std::pow(2., cents / 1200.)); x.gain = strength(vel) * std::pow(10.f, -.125f * una) * keyVoicing(key);      // the left pedal: a gentler recording, 2.5 dB down, a little duller
         const float at = p[kSoften] / 1000 * (float)sr; x.envInc = at < 1 ? 1.f : 1.f / at;
         // Played softer than it was recorded: a little darker, as a real string would be.
         const float open = 1 - std::max(0, r->vel - vel) * .0115f - .4f * una;
